@@ -4,7 +4,7 @@
     <XunitV3Version>4.0.4</XunitV3Version>
     <XunitRunnerVisualstudioVersion>4.0.0</XunitRunnerVisualstudioVersion>
     <CoverletVersion>10.1.2-preview.23.g52384d1f15</CoverletVersion>
-    <MicrosoftNETRuntimeVersion>10.0.15</MicrosoftNETRuntimeVersion>
+    <MicrosoftNETRuntimeVersion>11.0.1</MicrosoftNETRuntimeVersion>
     <MicrosoftTestingPlatformVersion>2.5.3</MicrosoftTestingPlatformVersion>
   </PropertyGroup>
   <ItemGroup>
