@@ -68,4 +68,4 @@ jobs:
           echo "Failed to merge the PR after $MAX_RETRIES attempts due to failing status checks."
           exit 1
       - name: Auto-merge for Dependabot PRs
-        run: gh pr merge --auto --merge "$PR_URL"
+        run: gh pr merge --auto --merge --match-head-commit "${{ github.event.pull_request.head.sha }}" "$PR_URL"
