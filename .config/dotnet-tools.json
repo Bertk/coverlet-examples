@@ -17,7 +17,7 @@
       "rollForward": false
     },
     "coverlet.console": {
-      "version": "10.1.2-preview.27.gb16eec8ebb",
+      "version": "10.1.2-preview.34.g240be39953",
       "commands": [
         "coverlet"
       ],
